@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Gestión de Tareas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Simulador de Gestión de Tareas</h1>
+        
+        <div class="description">
+            <h2>Descripción del Simulador</h2>
+            <p>Este simulador permite gestionar una lista de tareas pendientes. Puedes agregar nuevas tareas, marcarlas como completadas, eliminarlas y ver estadísticas sobre tu productividad.</p>
+            <p>Usa los botones de abajo para interactuar con el simulador. Los resultados se mostrarán en la consola de salida en la parte inferior de la página.</p>
+        </div>
+        
+        <div class="controls">
+            <button onclick="iniciarSimulador()">Iniciar Simulador</button>
+            <button onclick="agregarTarea()">Agregar Tarea</button>
+            <button onclick="listarTareas()">Listar Tareas</button>
+            <button onclick="completarTarea()">Completar Tarea</button>
+            <button onclick="eliminarTarea()">Eliminar Tarea</button>
+            <button onclick="mostrarEstadisticas()">Mostrar Estadísticas</button>
+        </div>
+        
+        <div class="task-list" id="taskList">
+            <p>Las tareas aparecerán aquí cuando las agregues</p>
+        </div>
+        
+        <div class="console-output" id="consoleOutput">
+            <p>La salida del simulador aparecerá aquí...</p>
+        </div>
+    </div>
+
+    <script src="js/simulador.js"></script>
+</body>
+</html>
